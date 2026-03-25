@@ -13,9 +13,11 @@ Compare EC2 instance type availability and On-Demand pricing between AWS China B
 
 - Python 3.10+
 
-## Setup
+## Getting Started
 
 ```bash
+git clone https://github.com/neillidocker/EC2-instance-comparison.git
+cd EC2-instance-comparison
 pip install -r requirements.txt
 ```
 
@@ -32,3 +34,6 @@ python compare_ec2_instances.py -f csv -o ec2_comparison.csv
 python compare_ec2_instances.py -f html -o ec2_comparison.html
 ```
 
+## Author
+
+Neil Li — [GitHub](https://github.com/neillidocker)
